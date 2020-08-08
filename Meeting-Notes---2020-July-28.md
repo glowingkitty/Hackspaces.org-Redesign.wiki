@@ -1,5 +1,5 @@
 ### Let's stay connected also after HOPE!
-* Riot (chat): https://riot.hope.net/#/room/#tech-support:hope.net
+* Riot (chat): *(outdated link, we moved out chat to Freenode on IRC, #hackerspaces)*
 * Figma (Design): https://www.figma.com/file/0oos6GDzawT7LEK4g7bFR2/Hackspaces.org-Redesign?node-id=0%3A1
 * Github: https://github.com/glowingkitty/Hackspaces.org-Redesign
 * BigBlueButton (video call): https://bbb2.rawmushroom.com
